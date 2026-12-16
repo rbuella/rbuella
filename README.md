@@ -114,7 +114,7 @@
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rbuella&show_icons=true&bg_color=09090b&title_color=00d4ff&icon_color=00d4ff&text_color=e4e4e7&border_color=27272a&count_private=true&include_all_commits=true" alt="Leon's GitHub Stats" height="175" />
+  <img src="https://github-readme-stats.vercel.app/api?username=rbuella&show_icons=true&bg_color=09090b&title_color=00d4ff&icon_color=00d4ff&text_color=e4e4e7&border_color=27272a&count_private=true" alt="Leon's GitHub Stats" height="175" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rbuella&layout=compact&bg_color=09090b&title_color=00d4ff&text_color=e4e4e7&border_color=27272a" alt="Top Languages" height="175" />
 </div>
 
